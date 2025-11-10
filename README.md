@@ -142,5 +142,5 @@ cv2.destroyAllWindows()
 
 ```
 
-# Result
+## Result
 Face detection and eye detection has been successfully executed
